@@ -106,7 +106,7 @@ class QueryEngine():
 
         decodedOutput = self.tokenizer.batch_decode(
             modelOutput
-            , skip_special_tokens=False
+            , skip_special_tokens=True
         )
 
         return decodedOutput
